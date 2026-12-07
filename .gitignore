@@ -1,0 +1,5 @@
+.env
+.venv
+.idea
+anon.session
+.DS_Store
