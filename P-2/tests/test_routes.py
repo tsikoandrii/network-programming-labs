@@ -16,7 +16,7 @@ def test_health(client):
 def test_divide_ok(client):
     response = client.get("/api/divide?a=10&b=4")
     assert response.status_code == 200
-    assert response.json == {"result": 3.0}
+    assert response.json == {"result": 2.5}
 
 
 def test_divide_by_zero(client):
